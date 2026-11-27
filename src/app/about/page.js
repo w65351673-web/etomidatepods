@@ -28,10 +28,10 @@ export const metadata = {
     title: "About EtomidatePods — Quality & Trust Since 2019",
     description:
       "GMP-certified lab sourcing, ≥99.8% purity, COA with every order. Learn why researchers worldwide trust EtomidatePods.com.",
-    url: "https://etomidatepods.com/about",
+    url: "https://www.etomidatepods.com/about",
   },
   alternates: {
-    canonical: "https://etomidatepods.com/about",
+    canonical: "https://www.etomidatepods.com/about",
   },
 };
 

@@ -45,7 +45,7 @@ export default function ContactPage() {
   };
 
   const channels = [
-    { icon: FaWhatsapp, label: "WhatsApp", value: "+1 346 872 1280", note: "Fastest — usually under 2h", href: "https://wa.me/13468721280", accent: "#25d366" },
+    { icon: FaWhatsapp, label: "WhatsApp", value: "+1 432 373 9073", note: "Fastest — usually under 2h", href: "https://wa.me/14323739073", accent: "#25d366" },
     { icon: FaTelegramPlane, label: "Telegram", value: "@Zhong5cla", note: "Order is copied for you to paste", href: "https://t.me/Zhong5cla", accent: "#2aa3e0" },
   ];
 

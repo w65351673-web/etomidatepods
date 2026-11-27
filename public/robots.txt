@@ -3,4 +3,4 @@ Allow: /
 Disallow: /admin
 Disallow: /api
 
-Sitemap: https://etomidatepods.com/sitemap.xml
+Sitemap: https://www.etomidatepods.com/sitemap.xml

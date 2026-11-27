@@ -3,7 +3,7 @@ import dbConnect from "@/lib/mongodb";
 import Product from "@/models/Product";
 import ProductDetailClient from "./ProductDetailClient";
 
-const BASE_URL = "https://etomidatepods.com";
+const BASE_URL = "https://www.etomidatepods.com";
 
 async function getProduct(slug) {
   try {

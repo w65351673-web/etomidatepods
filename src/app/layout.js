@@ -20,13 +20,13 @@ const barlowCondensed = Barlow_Condensed({
 });
 
 export const metadata = {
-  metadataBase: new URL("https://etomidatepods.com"),
+  metadataBase: new URL("https://www.etomidatepods.com"),
   title: {
     default: "EtomidatePods — Premium K-Pods, Powder & Liquid | EtomidatePods.com",
     template: "%s | EtomidatePods.com",
   },
   description:
-    "EtomidatePods.com — Premium etomidate powder, K-Pods vape cartridges & liquid solutions. Lab-tested ≥99.8% purity. COA certified, discreet worldwide shipping within 72h.",
+    "EtomidatePods.com — Premium etomidate powder, K-Pods vape cartridges & liquid. Lab-tested ≥99.8% purity, COA certified, discreet worldwide shipping.",
   keywords: [
     "buy etomidate online",
     "etomidate for sale",
@@ -142,7 +142,7 @@ export const metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://etomidatepods.com",
+    url: "https://www.etomidatepods.com",
     siteName: "EtomidatePods.com",
     title: "EtomidatePods — Premium K-Pods, Powder & Liquid",
     description:
@@ -166,7 +166,7 @@ export const metadata = {
     },
   },
   alternates: {
-    canonical: "https://etomidatepods.com",
+    canonical: "https://www.etomidatepods.com",
   },
   icons: {
     icon: "/favicon.svg",
@@ -191,14 +191,14 @@ export default function RootLayout({ children }) {
               "@context": "https://schema.org",
               "@type": "Organization",
               name: "EtomidatePods",
-              url: "https://etomidatepods.com",
-              logo: "https://etomidatepods.com/logo.svg",
+              url: "https://www.etomidatepods.com",
+              logo: "https://www.etomidatepods.com/logo.svg",
               description:
                 "Supplier of lab-tested etomidate products — K-Pods vape, powder and liquid solutions with COA certification.",
               contactPoint: {
                 "@type": "ContactPoint",
                 contactType: "customer service",
-                url: "https://etomidatepods.com/contact",
+                url: "https://www.etomidatepods.com/contact",
               },
               sameAs: [],
             }),

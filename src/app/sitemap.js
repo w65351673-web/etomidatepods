@@ -4,7 +4,7 @@ import dbConnect from "@/lib/mongodb";
 import Product from "@/models/Product";
 
 export default async function sitemap() {
-  const baseUrl = "https://etomidatepods.com";
+  const baseUrl = "https://www.etomidatepods.com";
 
   let productUrls = [];
   try {

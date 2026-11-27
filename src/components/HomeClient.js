@@ -31,11 +31,11 @@ export default function HomeClient({ products = [], siteSettings = {} }) {
     "@context": "https://schema.org",
     "@type": "WebSite",
     name: "EtomidatePods",
-    url: "https://etomidatepods.com",
+    url: "https://www.etomidatepods.com",
     description: "Premium pharmaceutical-grade etomidate products — powder, K-Pods vape & liquid solutions.",
     potentialAction: {
       "@type": "SearchAction",
-      target: "https://etomidatepods.com/shop?q={search_term_string}",
+      target: "https://www.etomidatepods.com/shop?q={search_term_string}",
       "query-input": "required name=search_term_string",
     },
   };
@@ -418,7 +418,7 @@ function PromiseSection() {
             ))}
           </ul>
           <div className="mt-10 flex flex-wrap gap-3">
-            <a href="https://wa.me/13468721280" target="_blank" rel="noopener noreferrer" className="btn-ember"><FaWhatsapp className="w-4 h-4" /> Talk to us</a>
+            <a href="https://wa.me/14323739073" target="_blank" rel="noopener noreferrer" className="btn-ember"><FaWhatsapp className="w-4 h-4" /> Talk to us</a>
             <a href="https://t.me/Zhong5cla" target="_blank" rel="noopener noreferrer" className="btn-ghost"><FaTelegramPlane className="w-4 h-4" /> Telegram</a>
           </div>
         </motion.div>
